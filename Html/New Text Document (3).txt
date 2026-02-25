@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title> E-Commerce </title>
+</head>
+
+<body>
+
+<h1>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; DRF ECOM PLATFROM </h1>
+
+
+
+
+<hr>
+
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;	
+
+
+<h2>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;Laptops:</h2>
+
+
+<table align="center" border=0	 cellpadding="10">
+</br>
+<tr>
+ <th><img src="M1.webp" height ="200" width="200"> </th>
+<th><img src="M2.webp" height ="200" width="200"> </th>
+<th><img src="M3.jpg" height ="200" width="200"> </th>
+</tr>
+<tr>
+ <th>RAM:16 GB </th><br></br>
+<th>RAM:16GB </th></br>
+<th>RAM:16GB </th>
+
+
+</tr>
+
+<tr>
+ <th>ROM:512 SSD </th>
+<th>ROM:512 SSD </th>
+<th>ROM:512 SSD </th>
+</tr>
+<tr>
+ <th>Processor:I5 </th>
+<th>Processor:i5 </th>
+<th>Processor:i7 </th>
+</tr>
+
+<tr>
+ <th>Price:55000 </th>
+<th>Price:45000 </th>
+<th>Price:60000 </th>
+</tr>
+
+<tr>
+<th><button>But Now</button></th>
+<th><button>But Now</button></th>
+<th><button>But Now</button></th>
+
+</tr>
+
+
+
+
+
+
+</table>
+
+
+
+
+
+</body>
+
+
+</html>
